@@ -3,11 +3,11 @@
   "projection": "deixic-python",
   "projectionSchemaVersion": 1,
   "sourceRepository": "dx-corp/mono",
-  "sourceSha": "c7cddbd5eb843d38ea30862ff5c6bfa938ef237c",
+  "sourceSha": "d5572cdb14215e56f4673d27d226961c9d67315f",
   "destinationRepository": "dx-corp/deixic-python",
-  "priorProjectedBase": "08b57ee70d6a6af468c493cdfba5ae0aea01b134",
+  "priorProjectedBase": "979cff70561b578238d479a18c718524ef0be983",
   "definitionDigest": "eedaf99642ef977b56b6e12ce151e1834670560f00294e89224f0628882937d9",
-  "toolDigest": "97c2806033dadd547e60662e85b726624871f316",
+  "toolDigest": "4f09e941743e6548d912c987b784364ac89e4f16",
   "contentDigest": "a296613d55365d741e25fd633da7925cfdb0008165ada6a46ed17a73b2e45100",
   "publicationEligible": true
 }
